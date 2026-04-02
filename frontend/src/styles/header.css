@@ -1,0 +1,30 @@
+.header {
+  background-color: hwb(314 2% 7% / 0.745);
+  color: rgb(186, 22, 22);
+  padding: 50px;
+  text-align: center;
+  border-bottom: 5px solid #de9b27;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.header nav {
+  margin-top: 20px;
+}
+
+.header nav a {
+  color: rgb(201, 33, 33);
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+  color: #ffdd00;
+}

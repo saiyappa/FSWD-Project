@@ -1,0 +1,77 @@
+/* Full screen wrapper */
+.video-wrapper {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+/* Background video */
+.video-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Center Card */
+.content-card {
+  width: 90%;
+  max-width: 750px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+/* Header pink section */
+.dashboard-header {
+  background: linear-gradient(135deg, #ff00cc, #cc00ff);
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+  border-bottom: 5px solid gold;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* Main content area */
+.main-content {
+  padding: 30px;
+}
+
+/* Navigation buttons */
+nav {
+  text-align: center;
+  margin: 15px 0;
+}
+
+nav button {
+  margin: 0 8px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: #1e73e8;
+  color: white;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #0b57d0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: white;
+}

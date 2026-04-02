@@ -1,0 +1,15 @@
+.footer {
+  background-color: #8c430c78;
+  color: rgb(49, 42, 42);
+  text-align: center;
+  padding: 55px 0;
+  position: relative;
+  bottom: 12;
+  width: 100%;
+  border-top: 5px solid hsl(214, 57%, 55%);
+}
+
+.footer p {
+  margin: 100;
+  font-size: 44px;
+}
